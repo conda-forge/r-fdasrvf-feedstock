@@ -3,7 +3,7 @@
 
 package:
   name: r-fdasrvf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bc5dbe6268cb140d317ea6b41d39e2806989a3e4b1a632b4029997c7d4292dd1
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
